@@ -1,5 +1,9 @@
 # Context gate
 
+## Optional personal learning
+
+Once per writing task, follow [personal writing learning](personal-writing-learning.md) to check for an enabled private profile. Apply it only where relevant and, after the task, learn from eligible user feedback. If learning is not enabled or the profile is unavailable, continue normally.
+
 ## Decision rule
 
 Ask only when the missing answer could materially change the result. Reuse context already available. Do not force a questionnaire on a complete brief.

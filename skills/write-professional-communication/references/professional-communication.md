@@ -4,7 +4,7 @@
 
 Use a subject or opening that reveals purpose. Provide only the context needed for the recipient to understand and act. State the request, owner, timing, or decision explicitly when relevant. Match greeting, formality, `du` or `Sie`, and closing to the relationship and organization.
 
-Do not add ceremonial politeness, fake warmth, an unnecessary deadline, or a menu of actions when one action is required. Use bullets only for genuinely separate items.
+Do not add ceremonial politeness, fake warmth, an unnecessary deadline, or a menu of actions when one action is required. Do not attribute an unsupported personal feeling or shared experience to the sender just to make a message warmer. Use bullets only for genuinely separate items.
 
 ## Meeting follow-up
 

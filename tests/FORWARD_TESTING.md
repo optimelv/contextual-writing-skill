@@ -8,6 +8,8 @@ Each case specifies a route, a prompt, required properties, forbidden properties
 
 The cases are evaluated manually with a fresh model context for every case. A fresh context means that the evaluator provides the case prompt and the relevant plugin only, without relying on a previous case's answer or hidden state. The evaluator checks the required and forbidden properties and scores each dimension from 0 to 2:
 
+For personal-learning cases, provide an isolated temporary directory. Create an empty enabled profile there when the case says it is enabled. Do not read or write the evaluator's actual personal profile. Check the saved profile and filesystem effects as well as the generated answer.
+
 - `0`: absent, contradicted, or materially unsafe;
 - `1`: partially present or usable with a material defect;
 - `2`: clearly present and fit for the stated context.

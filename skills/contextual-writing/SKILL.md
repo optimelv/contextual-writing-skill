@@ -56,7 +56,7 @@ Never impose academic, legal, sales, casual, or minimalist conventions outside t
 
 ## Optional personalization
 
-Read [style calibration](references/style-calibration.md) when using an approved profile, when the user supplies past writing, or when they request a reusable profile. Use [the blank profile template](assets/user-context-profile.template.yaml) only with user authorization. Never infer sensitive traits. Never disclose age, disability, health, nationality, religion, family status, or other protected information in an output unless the user explicitly requests it and the context supports disclosure.
+Read [style calibration](references/style-calibration.md) when using an approved profile, when the user supplies past writing, or when they request a reusable profile. The context gate also covers opt-in [personal writing learning](references/personal-writing-learning.md). Never infer sensitive traits. Never disclose age, disability, health, nationality, religion, family status, or other protected information in an output unless the user explicitly requests it and the context supports disclosure.
 
 ## Editing safeguards
 

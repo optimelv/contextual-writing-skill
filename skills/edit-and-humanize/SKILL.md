@@ -7,7 +7,7 @@ description: Audit, minimally revise, fully rewrite, compress, expand, localize,
 
 Hard stop: do not rewrite operative legal, contractual, regulatory, policy, specification, or compliance wording into replacement text. Route first to [professional communication](../write-professional-communication/SKILL.md), reproduce the original unchanged under `Original operative wording`, and offer only a separately labeled non-operative plain-language explanation unless an authorized domain owner supplies or approves replacement wording.
 
-1. Read the shared [evidence rules](../contextual-writing/references/evidence-and-preservation.md), [language rules](../contextual-writing/references/language-and-register.md), [humanizing and QA](../contextual-writing/references/humanizing-and-qa.md), [submission readiness](../contextual-writing/references/submission-readiness.md), and [style calibration](../contextual-writing/references/style-calibration.md) when samples exist.
+1. Read the shared [context gate](../contextual-writing/references/context-gate.md), [evidence rules](../contextual-writing/references/evidence-and-preservation.md), [language rules](../contextual-writing/references/language-and-register.md), [humanizing and QA](../contextual-writing/references/humanizing-and-qa.md), [submission readiness](../contextual-writing/references/submission-readiness.md), and [style calibration](../contextual-writing/references/style-calibration.md) when samples exist.
 2. Read [editing modes](references/editing-modes.md).
 3. Identify the requested mode, audience, language, register, protected material, format, and change budget from context. Ask only when ambiguity would materially change the edit.
 4. Build claim, persona, and structure locks from the original.
