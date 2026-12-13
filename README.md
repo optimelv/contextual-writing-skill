@@ -4,11 +4,15 @@
 
 # Contextual Writing
 
-Writing that fits the reader, the situation, and the facts you can actually support.
-
 Contextual Writing brings ten coordinated writing skills to **Claude Code and Codex**. Use them in German or English for applications, academic work, professional communication, research, slides, and more.
 
-[Get started](#get-started) · [How it works](#how-it-works) · [Personal learning](#optional-personal-learning) · [Skills](#the-skills) · [Templates](#templates)
+**Example edit for a note to a colleague**
+
+> I wanted to reach out to ask whether you might potentially have time to discuss the proposal.
+
+A more direct version reads “Do you have time to discuss the proposal?”
+
+[Get started](#get-started) &nbsp;&nbsp; [How it works](#how-it-works) &nbsp;&nbsp; [Personal learning](#optional-personal-learning) &nbsp;&nbsp; [Skills](#the-skills) &nbsp;&nbsp; [Templates](#templates)
 
 [![Validation status](https://github.com/optimelv/contextual-writing-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/optimelv/contextual-writing-skill/actions/workflows/validate.yml) [![MIT license](https://img.shields.io/badge/license-MIT-a3422e?labelColor=242421)](LICENSE)
 
@@ -129,7 +133,7 @@ Three fictional English examples, each on one A4 page. Open a preview to read th
 | Dense CV | Early-career CV | Cover letter |
 | :---: | :---: | :---: |
 | [![Dense CV preview](docs/previews/generic-cv-template-1.png)](docs/previews/generic-cv-template.pdf) | [![Early-career CV preview](docs/previews/generic-cv-template-early-career-1.png)](docs/previews/generic-cv-template-early-career.pdf) | [![Cover letter preview](docs/previews/generic-cover-letter-template-1.png)](docs/previews/generic-cover-letter-template.pdf) |
-| [PDF](docs/previews/generic-cv-template.pdf) · [Word](skills/write-career-documents/assets/generic-cv-template.docx) | [PDF](docs/previews/generic-cv-template-early-career.pdf) · [Word](skills/write-career-documents/assets/generic-cv-template-early-career.docx) | [PDF](docs/previews/generic-cover-letter-template.pdf) · [Word](skills/write-career-documents/assets/generic-cover-letter-template.docx) |
+| [PDF](docs/previews/generic-cv-template.pdf) &nbsp;&nbsp; [Word](skills/write-career-documents/assets/generic-cv-template.docx) | [PDF](docs/previews/generic-cv-template-early-career.pdf) &nbsp;&nbsp; [Word](skills/write-career-documents/assets/generic-cv-template-early-career.docx) | [PDF](docs/previews/generic-cover-letter-template.pdf) &nbsp;&nbsp; [Word](skills/write-career-documents/assets/generic-cover-letter-template.docx) |
 
 Replace the example content with your own experience. Layout and length should follow the application requirements.
 
@@ -147,4 +151,4 @@ To review generated writing, use the [example tasks](tests/forward_cases.json) a
 
 ---
 
-[MIT license](LICENSE) · [Sources and acknowledgments](NOTICE.md)
+[MIT license](LICENSE) &nbsp;&nbsp; [Sources and acknowledgments](NOTICE.md)
