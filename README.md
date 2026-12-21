@@ -14,7 +14,7 @@ A more direct version reads “Do you have time to discuss the proposal?”
 
 [Get started](#get-started) &nbsp;&nbsp; [How it works](#how-it-works) &nbsp;&nbsp; [Personal learning](#optional-personal-learning) &nbsp;&nbsp; [Skills](#the-skills) &nbsp;&nbsp; [Templates](#templates)
 
-[![Validation status](https://github.com/optimelv/contextual-writing-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/optimelv/contextual-writing-skill/actions/workflows/validate.yml) [![MIT license](https://img.shields.io/badge/license-MIT-a3422e?labelColor=242421)](LICENSE)
+[![Validation status](https://github.com/optimelv/contextual-writing-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/optimelv/contextual-writing-skill/actions/workflows/validate.yml)
 
 ## Get started
 
@@ -151,4 +151,4 @@ To review generated writing, use the [example tasks](tests/forward_cases.json) a
 
 ---
 
-[MIT license](LICENSE) &nbsp;&nbsp; [Sources and acknowledgments](NOTICE.md)
+[MITNC-1.0 license](LICENSE) &nbsp;&nbsp; [Sources and acknowledgments](NOTICE.md)
